@@ -40,15 +40,11 @@ The add and remove region brushes are used to add more detail when the threshold
 
 INSERT IMAGES
 
-### Zoom Tool
-
-INSERT ICON
+### Zoom Tool ![Zoom Tool](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_zoom_out_black_18dp.png)
 
 The zoom tool ('z' on the keyboard) allows you to pan and zoom on the image to get at smaller details in the image.  Use the mouse-wheel to zoom in or out, and click-and-drag the image to pan.
 
-### Flood Fill Tools
-
-INSERT ICONS
+### Flood Fill Tools ![Flood Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_fixed_black_18dp.png) ![Flood Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_not_fixed_black_18dp.png)
 
 Usually, the brush tools are not accurate enough to capture small details.  This is where the flood fill tools are useful.  The flood add tool ('f' on the keyboard) will add pixels to the foreground that are similar to a selected pixel, within a certain tolerance.  The flood remove tool ('l' on the keyboard) does the opposite.
 
@@ -56,20 +52,15 @@ With the flood add tool selected, select a pixel that you want to be foreground,
 
 INSERT IMAGES
 
-### No Root Tool
-INSERT ICON
+### No Root Tool ![No Root Tool](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_cancel_black_18dp.png)
 
 The no root tool ('x' on the keyboard) is useful for patches where no foreground pixels are present.  Simply press this button to remove all foreground (red pixels) from the mask. 
 
-### Previous and Next Patch Buttons
-
-INSERT ICONS
+### Previous and Next Patch Buttons ![Prev Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_previous_black_18dp.png) ![Next Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_next_black_18dp.png)
 
 The previous (left-arrow on the keyboard) and next (right-arrow on the keyboard) allow you to navigate between patches of the image.  Generally, you would annotate a patch, and the move to the next one.  When there are no more patches, a prompt will appear asking if you would like to save the annotations, and then you are done!
 
-### Add Tip Tool
-
-INSERT ICON
+### Add Tip Tool ![Add Tip](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_green_18dp.png)
 
 The add tip tool ('v' on the keyboard) allows you to mark a point on the image as a root tip.  Simply select the point that you want to mark, and it will appear as a green point.  
 
@@ -77,16 +68,15 @@ NOTE: The pixels you select must already be marked as foreground (must be red pi
 
 INSERT IMAGE
 
-### Add Branching
-INSERT ICON
+### Add Branching ![Add Branch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_orange_18dp.png)
+
 
 The add branching tool ('b' on the keyboard) works the same as the Add Tip Tool.
 
-### Add Crossing
-INSERT ICON
+### Add Crossing ![Add Cross](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_blue_18dp.png)
+
 The add crossing tool ('c' on the keyboard) works the same as the Add Tip Tool
 
-### Remove Landmark
-INSERT ICON
+### Remove Landmark ![Remove Landmark](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_remove_circle_outline_red_18dp.png)
 
 The remove landmark tool ('n' on the keyboard) works as a brush.  Paint on the points (made by the add tip, add branch, and add crossing tools) that you want to remove.  Use the mouse-wheel to adjust the brush size.
