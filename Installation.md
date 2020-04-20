@@ -31,6 +31,8 @@ chmod u+x friendly_gt_ubuntu-latest
 
 
 ## MacOs
+A MacOs application bundle can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_macos-app.zip).  It should be runnable just like any other mac app bundle once you have unzipped it.
+
 A MacOs binary can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_macos-latest).  Currently this binary must be run as a terminal program, by navigating to it and typing `./friendly_gt_macos-latest`.
 
 You will need to change the permissions of the binary file to be executable, and then you can run it as any other binary file.
