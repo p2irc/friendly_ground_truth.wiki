@@ -27,7 +27,7 @@ INSERT IMAGE
 The toolbar contains all of the tools you need to annotate an image.
 
 ### Threshold tool
-INSERT ICON
+![Threshold Icon](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_tune_black_18dp.png)
 
 The threshold tool allows you to adjust the overall threshold of the current patch.  This is useful when there is a clear split between the foreground and background.  The initial guess might be close, but you will often need to adjust it.  
 
