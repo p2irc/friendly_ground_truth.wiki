@@ -34,8 +34,7 @@ Activate the threshold tool by pressing the threshold icon (or 't' on the keyboa
 
 INSERT IMAGES
 
-### Add and Remove Region Brushes
-INSERT ICONS
+### Add and Remove Region Brushes ![Add Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_black_18dp.png) ![Remove Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_remove_circle_outline_black_18dp.png)
 
 The add and remove region brushes are used to add more detail when the threshold tool isn't enough.  The add region brush ('a' on the keyboard) will add a circular region to the foreground (making it red), and the remove region brush ('r' on the keyboard) does the opposite.  Simply click where you want to paint.  Use the mouse-wheel to increase or decrease the brush radius as needed.
 
