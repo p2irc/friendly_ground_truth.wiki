@@ -83,7 +83,7 @@ After:
 
 The previous (left-arrow on the keyboard) and next (right-arrow on the keyboard) allow you to navigate between patches of the image.  Generally, you would annotate a patch, and the move to the next one.  When there are no more patches, a prompt will appear asking if you would like to save the annotations, and then you are done!
 
-### Add Tip Tool ![Add Tip](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_green_18dp.png)
+### Add Tip Tool ![Add Tip](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_keyboard_arrow_down_green_18dp.png)
 
 The add tip tool ('v' on the keyboard) allows you to mark a point on the image as a root tip.  Simply select the point that you want to mark, and it will appear as a green point.  
 
@@ -91,12 +91,12 @@ NOTE: The pixels you select must already be marked as foreground (must be red pi
 
 ![Add Tip](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/add_tip.png)
 
-### Add Branching ![Add Branch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_orange_18dp.png)
+### Add Branching ![Add Branch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_call_split_orange_18dp.png)
 
 
 The add branching tool ('b' on the keyboard) works the same as the Add Tip Tool.
 
-### Add Crossing ![Add Cross](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_blue_18dp.png)
+### Add Crossing ![Add Cross](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_local_hospital_blue_18dp.png)
 
 The add crossing tool ('c' on the keyboard) works the same as the Add Tip Tool
 
