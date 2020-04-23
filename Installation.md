@@ -11,6 +11,8 @@ A windows executable can be downloaded [here](https://github.com/KyleS22/friendl
 
 You should be able to just download and run it.  You may need administrator privelages.
 
+NOTE: If windows gives a popup saying that "it protected you from a file", click on "more info", and then "run anyways".
+
 ### Troubleshooting
 Permission denied errors:
 - Check that you are an administrator
