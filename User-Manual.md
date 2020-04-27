@@ -57,6 +57,8 @@ Removing some regions:
 
 The zoom tool ('z' on the keyboard) allows you to pan and zoom on the image to get at smaller details in the image.  Use the mouse-wheel to zoom in or out, and click-and-drag the image to pan.
 
+Right click the mouse to reset the zoom to the original size and position.
+
 ### Flood Fill Tools ![Flood Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_fixed_black_18dp.png) ![Flood Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_not_fixed_black_18dp.png)
 
 Usually, the brush tools are not accurate enough to capture small details.  This is where the flood fill tools are useful.  The flood add tool ('f' on the keyboard) will add pixels to the foreground that are similar to a selected pixel, within a certain tolerance.  The flood remove tool ('l' on the keyboard) does the opposite.
