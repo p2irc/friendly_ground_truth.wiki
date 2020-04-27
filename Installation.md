@@ -7,9 +7,11 @@ Older versions can be found on the [releases page](https://github.com/KyleS22/fr
 Download the binary for your preferred operating system and follow the instructions below.
 
 ## Quick Links
-[Windows](##Windows)
-[Ubuntu](##Ubuntu)
-[MacOs](##MacOs)
+[Windows](#Windows)
+
+[Ubuntu](#Ubuntu)
+
+[MacOs](#MacOs)
 
 ## Windows
 A windows executable can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_windows-latest.exe).
