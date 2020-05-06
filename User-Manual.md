@@ -1,8 +1,21 @@
 # User Manual
+## Table of Contents
+- [Interface](#User_Interface)
+- [File Menu](#File_Menu)
+- [Help](#Help)
+- [The Info Panel](#The_Info_Panel)
+- [The Toolbar](#The_Toolbar)
+  - [Threshold Tool] (#Threshold_Tool) 
+  - [Region Brushes] (#Add_and_Remove_Region_Brushes)
+  - [Flood Fill Tools] (#Flood_Fill_Tools)
+  - [No Root Tool] (#No_Root_Tool)
+  - [Previous and Next Patch] (#Previous_and_Next_Patch_Buttons)
+  - [Panning and Zooming] (#Panning_and_Zooming)
+  - [Undo and Redo] (#Undo_and_Redo)
 
 First, please install the software if you have not already.  See [Installation](https://github.com/KyleS22/friendly_ground_truth/wiki/Installation) for details.
 
-# User Interface
+## User Interface
 This section will walk you through every button and menu in the interface, and what it does.
 
 ![Initial Interface](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/initial_interface.png)
@@ -28,7 +41,7 @@ The info panel sits at the bottom of the window and displays the current propert
 ## The Toolbar
 The toolbar contains all of the tools you need to annotate an image.   At any time, the selected tool can be adjusted using the info panel at the bottom of the screen, by holding down the `ALT` key and scrolling the mouse wheel, or by `ALT +` or `ALT -`.
 
-### Threshold tool ![Threshold Icon](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_tune_black_18dp.png)
+### Threshold Tool ![Threshold Icon](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_tune_black_18dp.png)
 
 The threshold tool allows you to adjust the overall threshold of the current patch.  This is useful when there is a clear split between the foreground and background.  The initial guess might be close, but you will often need to adjust it.  
 
