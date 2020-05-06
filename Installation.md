@@ -14,9 +14,9 @@ Download the binary for your preferred operating system and follow the instructi
 [MacOs](#MacOs)
 
 ## Windows
-A windows executable can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_windows-latest.exe).
+A windows executable can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt-windows.exe).
 
-You should be able to just download and run it.  You may need administrator privelages.
+You should be able to just download and run it.  You may need administrator privileges.  The first time you run it, it will ask if you want to install a shortcut to the start menu.  If you click yes, the program can be found and run from the start menu the next time you want to use it.
 
 NOTE: If windows gives a popup saying that "it protected you from a file", click on "more info", and then "run anyways".
 
@@ -27,18 +27,39 @@ Permission denied errors:
 - Perhaps anti-virus is interfering?
 
 ## Ubuntu
-An Ubuntu binary can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_ubuntu-latest).
+An Ubuntu version of the app can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt-ubuntu.zip).
 
-You will need to change the permissions of the binary file to be executable, and then you can run it as any other binary file.
+The zip file contains an executable binary file, an image, and a bash script that will install the application.  
 
-Copy-pasta:
+If you want the application to be runnable from the Ubuntu applications menu, or from any location in the terminal, run the installation script.  The application will be moved to `~/bin` and the script will check if this is on your `PATH`.  If it is not, you will be asked if you wish to add it.  A prompt for a .bashrc file will appear.  Leaving it blank will use the default `.bashrc`, but you can specify a different bash profile, such as `.bash_profile` if you have one set up.
+
+If you do not use the installation script, you will need to change the permissions of the binary file to be executable, and then you can run it as any other binary file.
+
+### Copy-pasta:
+#### Install
 ```
-wget https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_ubuntu-latest
+wget https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt-ubuntu.zip
+unzip friendly_gt-ubuntu.zip
+cd friendly_gt_ubuntu
+bash install_friendly_gt.sh
+```
+
+At this point, if no prompt appears, the application has been installed.
+
+Otherwise:
+```
+Add ~/bin to your path? (Y/N): yes
+Specify bash profile file (blank uses ~/.bashrc): ~/.bash_profile # This can be left blank if you prefer
+```
+
+#### Don't Install
+```
+wget https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt-ubuntu.zip
+unzip friendly_gt-ubuntu.zip
+cd friendly_gt_ubuntu
 chmod u+x friendly_gt_ubuntu-latest
 ./friendly_gt_ubuntu-latest
 ```
-
-
 ## MacOs
 A MacOs binary can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_macos-latest). 
 
