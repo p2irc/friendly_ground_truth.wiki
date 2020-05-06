@@ -5,13 +5,13 @@
 - [Help](#Help)
 - [The Info Panel](#The_Info_Panel)
 - [The Toolbar](#The_Toolbar)
-  - [Threshold Tool] (#Threshold_Tool) 
-  - [Region Brushes] (#Add_and_Remove_Region_Brushes)
-  - [Flood Fill Tools] (#Flood_Fill_Tools)
-  - [No Root Tool] (#No_Root_Tool)
-  - [Previous and Next Patch] (#Previous_and_Next_Patch_Buttons)
-  - [Panning and Zooming] (#Panning_and_Zooming)
-  - [Undo and Redo] (#Undo_and_Redo)
+  - [Threshold Tool](#Threshold_Tool) 
+  - [Region Brushes](#Add_and_Remove_Region_Brushes)
+  - [Flood Fill Tools](#Flood_Fill_Tools)
+  - [No Root Tool](#No_Root_Tool)
+  - [Previous and Next Patch](#Previous_and_Next_Patch_Buttons)
+  - [Panning and Zooming](#Panning_and_Zooming)
+  - [Undo and Redo](#Undo_and_Redo)
 
 First, please install the software if you have not already.  See [Installation](https://github.com/KyleS22/friendly_ground_truth/wiki/Installation) for details.
 
