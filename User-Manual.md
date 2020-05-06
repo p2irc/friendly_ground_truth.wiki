@@ -88,7 +88,8 @@ At any point the current image can be panned by either clicking the mouse-wheel 
 
 Zooming can be done at any time by holding down `CTRL` and scrolling the mouse-wheel, or by `CTRL +/-`.
 
-### Undo and Redo
+### Undo and Redo ![Undo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_undo_black_18dp.png) ![Redo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_redo_black_18dp.png)
+
 You can undo any operation by pressing the undo button, or using `CTRL-Z`.  There is an undo history of the last 20 events.
 
 Redo (`CTRL-R`) can be used to re-do an undone event.
