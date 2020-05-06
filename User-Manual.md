@@ -1,9 +1,9 @@
 # User Manual
 ## Table of Contents
-- [Interface](#User_Interface)
-- [File Menu](#File_Menu)
+- [Interface](#User-Interface)
+- [File Menu](#File-Menu)
 - [Help](#Help)
-- [The Info Panel](#The_Info_Panel)
+- [The Info Panel](#The-Info-Panel)
 - [The Toolbar](#The_Toolbar)
   - [Threshold Tool](#Threshold_Tool) 
   - [Region Brushes](#Add_and_Remove_Region_Brushes)
