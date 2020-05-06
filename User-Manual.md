@@ -41,7 +41,8 @@ The info panel sits at the bottom of the window and displays the current propert
 ## The Toolbar
 The toolbar contains all of the tools you need to annotate an image.   At any time, the selected tool can be adjusted using the info panel at the bottom of the screen, by holding down the `ALT` key and scrolling the mouse wheel, or by `ALT +` or `ALT -`.
 
-### Threshold Tool ![Threshold Icon](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_tune_black_18dp.png)
+### Threshold Tool 
+![Threshold Icon](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_tune_black_18dp.png)
 
 The threshold tool allows you to adjust the overall threshold of the current patch.  This is useful when there is a clear split between the foreground and background.  The initial guess might be close, but you will often need to adjust it.  
 
@@ -57,7 +58,8 @@ Scrolling Down:
 ![Thresh Down](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/thresh_scroll_down.png)
 
 
-### Add and Remove Region Brushes ![Add Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_black_18dp.png) ![Remove Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_remove_circle_outline_black_18dp.png)
+### Add and Remove Region Brushes 
+![Add Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_black_18dp.png) ![Remove Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_remove_circle_outline_black_18dp.png)
 
 The add and remove region brushes are used to add more detail when the threshold tool isn't enough.  The add region brush ('a' on the keyboard) will add a circular region to the foreground (making it red), and the remove region brush ('r' on the keyboard) does the opposite.  Simply click where you want to paint.  Use `ALT mouse-wheel` to increase or decrease the brush radius as needed.
 
@@ -70,7 +72,8 @@ Adding some regions:
 Removing some regions:
 ![Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/brushes_remove.png)
 
-### Flood Fill Tools ![Flood Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_fixed_black_18dp.png) ![Flood Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_not_fixed_black_18dp.png)
+### Flood Fill Tools 
+![Flood Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_fixed_black_18dp.png) ![Flood Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_not_fixed_black_18dp.png)
 
 Usually, the brush tools are not accurate enough to capture small details.  This is where the flood fill tools are useful.  The flood add tool ('f' on the keyboard) will add pixels to the foreground that are similar to a selected pixel, within a certain tolerance.  The flood remove tool ('l' on the keyboard) does the opposite.
 
@@ -82,7 +85,8 @@ Adding with low tolerance:
 Increasing the tolerance:
 ![High tolerance Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/flood_add_high.png)
 
-### No Root Tool ![No Root Tool](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_cancel_black_18dp.png)
+### No Root Tool 
+![No Root Tool](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_cancel_black_18dp.png)
 
 The no root tool ('x' on the keyboard) is useful for patches where no foreground pixels are present.  Simply press this button to remove all foreground (red pixels) from the mask. 
 
@@ -92,7 +96,8 @@ Before:
 After:
 ![After No Root](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/no_root_after.png)
 
-### Previous and Next Patch Buttons ![Prev Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_previous_black_18dp.png) ![Next Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_next_black_18dp.png)
+### Previous and Next Patch Buttons 
+![Prev Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_previous_black_18dp.png) ![Next Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_next_black_18dp.png)
 
 The previous (left-arrow on the keyboard) and next (right-arrow on the keyboard) allow you to navigate between patches of the image.  Generally, you would annotate a patch, and the move to the next one.  When there are no more patches, a prompt will appear asking if you would like to save the annotations, and then you are done!
 
@@ -101,7 +106,8 @@ At any point the current image can be panned by either clicking the mouse-wheel 
 
 Zooming can be done at any time by holding down `CTRL` and scrolling the mouse-wheel, or by `CTRL +/-`.
 
-### Undo and Redo ![Undo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_undo_black_18dp.png) ![Redo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_redo_black_18dp.png)
+### Undo and Redo 
+![Undo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_undo_black_18dp.png) ![Redo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_redo_black_18dp.png)
 
 You can undo any operation by pressing the undo button, or using `CTRL-Z`.  There is an undo history of the last 20 events.
 
