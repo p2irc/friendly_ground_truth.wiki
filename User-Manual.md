@@ -102,9 +102,9 @@ After:
 The previous (left-arrow on the keyboard) and next (right-arrow on the keyboard) allow you to navigate between patches of the image.  Generally, you would annotate a patch, and the move to the next one.  When there are no more patches, a prompt will appear asking if you would like to save the annotations, and then you are done!
 
 ### Panning and Zooming
-At any point the current image can be panned by either clicking the mouse-wheel in and dragging the mouse, or by holding down `CTRL` and clicking and dragging.
+At any point the current image can be panned by either clicking the mouse-wheel in and dragging the mouse, or by left clicking and dragging.
 
-Zooming can be done at any time by holding down `CTRL` and scrolling the mouse-wheel, or by `CTRL +/-`.
+Zooming can be done at any time by scrolling the mouse-wheel, or by `CTRL +/-`.
 
 ### Undo and Redo 
 ![Undo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_undo_black_18dp.png) ![Redo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_redo_black_18dp.png)
