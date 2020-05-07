@@ -18,7 +18,7 @@ A windows package can be downloaded [here](https://github.com/KyleS22/friendly_g
 
 Unzip the package, and run `friendly_gt-installer.exe`.  It will install the necessary files and create a shortcut in the start menu.
 
-If you really don't want to install it, you can navigate into the friendly_gt folder, find the `friendly_gt.exe` file, and run it from there.
+If you really don't want to install it, you can navigate into the `friendly_gt` folder, find the `friendly_gt.exe` file, and run it from there.
 
 NOTE: If windows gives a popup saying that "it protected you from a file", click on "more info", and then "run anyways".
 
