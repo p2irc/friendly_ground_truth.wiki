@@ -14,9 +14,11 @@ Download the binary for your preferred operating system and follow the instructi
 [MacOs](#MacOs)
 
 ## Windows
-A windows executable can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt-windows.exe).
+A windows package can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt-windows.zip).
 
-You should be able to just download and run it.  You may need administrator privileges.  The first time you run it, it will ask if you want to install a shortcut to the start menu.  If you click yes, the program can be found and run from the start menu the next time you want to use it.
+Unzip the package, and run `friendly_gt-installer.exe`.  It will install the necessary files and create a shortcut in the start menu.
+
+If you really don't want to install it, you can navigate into the friendly_gt folder, find the `friendly_gt.exe` file, and run it from there.
 
 NOTE: If windows gives a popup saying that "it protected you from a file", click on "more info", and then "run anyways".
 
