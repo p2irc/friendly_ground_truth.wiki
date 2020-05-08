@@ -39,14 +39,14 @@ The second option displays keyboard shortcuts for all of the tools.
 The info panel sits at the bottom of the window and displays the current properties of the selected tool.  If no tool is selected, it will display "No Tool Selected".
 
 ## The Toolbar
-The toolbar contains all of the tools you need to annotate an image.   At any time, the selected tool can be adjusted using the info panel at the bottom of the screen, by holding down the `ALT` key and scrolling the mouse wheel, or by `ALT +` or `ALT -`.
+The toolbar contains all of the tools you need to annotate an image.   At any time, the selected tool can be adjusted using the info panel at the bottom of the screen, by holding down the `CTRL` key and scrolling the mouse wheel, or by `CTRL +` or `CTRL -`.
 
 ### Threshold Tool 
 ![Threshold Icon](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_tune_black_18dp.png)
 
 The threshold tool allows you to adjust the overall threshold of the current patch.  This is useful when there is a clear split between the foreground and background.  The initial guess might be close, but you will often need to adjust it.  
 
-Activate the threshold tool by pressing the threshold icon (or 't' on the keyboard).  Holding down `ALT` and scrolling the mouse-wheel up will decrease the threshold (add more red pixels), and scrolling down will increase the threshold (remove red pixels)
+Activate the threshold tool by pressing the threshold icon (or 't' on the keyboard).  Holding down `CTRL` and scrolling the mouse-wheel up will decrease the threshold (add more red pixels), and scrolling down will increase the threshold (remove red pixels)
 
 Before Threshold Adjust:
 ![Threshold Before](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/initial_thresh.png)
@@ -61,7 +61,7 @@ Scrolling Down:
 ### Add and Remove Region Brushes 
 ![Add Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_add_circle_outline_black_18dp.png) ![Remove Region Brush](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_remove_circle_outline_black_18dp.png)
 
-The add and remove region brushes are used to add more detail when the threshold tool isn't enough.  The add region brush ('a' on the keyboard) will add a circular region to the foreground (making it red), and the remove region brush ('r' on the keyboard) does the opposite.  Simply click where you want to paint.  Use `ALT mouse-wheel` to increase or decrease the brush radius as needed.
+The add and remove region brushes are used to add more detail when the threshold tool isn't enough.  The add region brush ('a' on the keyboard) will add a circular region to the foreground (making it red), and the remove region brush ('r' on the keyboard) does the opposite.  Simply click where you want to paint.  Use `CTRL mouse-wheel` to increase or decrease the brush radius as needed.
 
 Before:
 ![Before](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/brushes_before.png)
@@ -77,7 +77,7 @@ Removing some regions:
 
 Usually, the brush tools are not accurate enough to capture small details.  This is where the flood fill tools are useful.  The flood add tool ('f' on the keyboard) will add pixels to the foreground that are similar to a selected pixel, within a certain tolerance.  The flood remove tool ('l' on the keyboard) does the opposite.
 
-With the flood add tool selected, select a pixel that you want to be foreground, then hold down `ALT` and use the mouse-wheel (or the info panel at the bottom, or `ALT +/-` ) to increase or decrease the tolerance to select more pixels in the area.
+With the flood add tool selected, select a pixel that you want to be foreground, then hold down `CTRL` and use the mouse-wheel (or the info panel at the bottom, or `CTRL +/-` ) to increase or decrease the tolerance to select more pixels in the area.
 
 Adding with low tolerance:
 ![Low Tolerance Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/flood_add_low.png)
@@ -104,7 +104,7 @@ The previous (left-arrow on the keyboard) and next (right-arrow on the keyboard)
 ### Panning and Zooming
 At any point the current image can be panned by either clicking the mouse-wheel in and dragging the mouse, or by left clicking and dragging.
 
-Zooming can be done at any time by scrolling the mouse-wheel, or by `CTRL +/-`.
+Zooming can be done at any time by scrolling the mouse-wheel, or by `+/-`.
 
 ### Undo and Redo 
 ![Undo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_undo_black_18dp.png) ![Redo](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_redo_black_18dp.png)
