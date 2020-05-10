@@ -23,6 +23,16 @@ The root directory contains many files and folders, which are listed and describ
 
 ## Tests
 
+## Issues and Pull Requests
+
 ## Continuous Integration Services
+
+### CI Tests
+
+### Code Coverage
+
+### Changelog Enforcement
+
+### Release
 
 ## Deployment
