@@ -11,7 +11,7 @@ source /env/bin/activate
 The main entry point for the program is run.py.  It has one command line argument, which is a `-debug` flag that enables logging.
 
 ```
-python run.py <-debug>  #  The -debug is optional
+python run.py -debug  #  The -debug is optional and enables logging output to the console
 ```
 
 This will start the main program interface.
