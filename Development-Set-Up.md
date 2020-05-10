@@ -24,3 +24,5 @@ The root directory contains many files and folders, which are listed and describ
 ## Tests
 
 ## Continuous Integration Services
+
+## Deployment
