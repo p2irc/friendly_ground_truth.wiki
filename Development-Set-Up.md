@@ -41,6 +41,27 @@ The root directory contains many files and folders, which are listed and describ
     - Contains automated pytests for the project
 
 ## External Convenience Scripts
+The `external_scripts` folder contains scripts that are useful when developing the software.
+
+`embed_icon.py` is a python scripts that converts a png image into a 64 bit encoded string, and adds it as a variable to a specified `icon_strings.py` file.  The file for this project is located at `friendly_ground_truth/view/icons/icon_strings/py`.  This file is used to import byte string representations of the icons used in the application to remove the complexity of dealing with relative image paths for the executable.  
+
+Use this script if you need to add a new icon to the project, then import the variable from the `icon_strings.py` file where you need them. Strings can be decoded for use with Tkinter as follows:
+
+```
+import base64  # For encoding/decoding base 64 strings
+
+from PIL import Image  # To load the image                                                        
+from PIL import ImageTk as itk  # To allow Tkinter to use PNGs
+
+# Import the icon byte string
+from friendly_ground_truth.view.icons.icon_strings import icon_name
+  
+icon_data = Image.open(BytesIO(base64.b64decode(icon_name)))  # Convert the base 64 string to image and open with PIL                                                                        
+icon_image = itk.PhotoImage(icon_data)    # Load the PNG for Tkinter
+```
+
+
+
 
 ## Tests
 
