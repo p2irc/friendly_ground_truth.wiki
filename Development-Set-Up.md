@@ -116,4 +116,17 @@ A check is run on new tags to ensure that the tag version, the code version, and
 
 ### Release
 An action is run on new tags to build and deploy the project binaries to the [Releases Page](https://github.com/KyleS22/friendly_ground_truth/releases).
+
 ## Deployment
+When the development branch is ready for a new release, use the following steps:
+
+- Make sure the changelog is up to date
+  - Changelog points should be simple and human readable, NOT JUST COMMIT MESSAGES
+  - The newest version string should be the top entry (after the empty [Unreleased] entry)
+- Updated the version number in `friendly_ground_truth/version_info.py`
+- Re-generate the documentation
+- Create a Pull Request to master
+- Ensure all checks pass
+- Review the code
+- Merge
+- Tag the master branch with the new version
