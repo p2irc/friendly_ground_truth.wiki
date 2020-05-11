@@ -118,6 +118,8 @@ A check is run on new tags to ensure that the tag version, the code version, and
 An action is run on new tags to build and deploy the project binaries to the [Releases Page](https://github.com/KyleS22/friendly_ground_truth/releases).
 
 ## Deployment
+The project is distributed using [Pyinstaller](https://www.pyinstaller.org/) to generate OS dependent binaries.  The command used is `pyinstaller --windowed --hidden-import='PIL._tkinter_finder' run.py -n friendly_gt`
+
 When the development branch is ready for a new release, use the following steps:
 
 - Make sure the changelog is up to date
