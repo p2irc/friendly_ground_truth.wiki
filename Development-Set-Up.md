@@ -3,14 +3,14 @@
 ## Setting up the environment
 This project is developed using python3 and virtualenv environments.  To get started, from the root repository directory:
 
-```
+```bash
 pip install -r requirements.txt
 source /env/bin/activate
 ```
 
 The main entry point for the program is run.py.  It has one command line argument, which is a `-debug` flag that enables logging.
 
-```
+```bash
 python run.py -debug  #  The -debug is optional and enables logging output to the console
 ```
 
@@ -47,7 +47,7 @@ The `external_scripts` folder contains scripts that are useful when developing t
 
 Use this script if you need to add a new icon to the project, then import the variable from the `icon_strings.py` file where you need them. Strings can be decoded for use with Tkinter as follows:
 
-```
+```python
 import base64  # For encoding/decoding base 64 strings
 
 from PIL import Image  # To load the image                                                        
