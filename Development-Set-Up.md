@@ -87,6 +87,9 @@ Pytest fixtures should be used to define any commonly used test set-up and mocki
 See the [Code Style Guide](https://github.com/KyleS22/friendly_ground_truth/wiki/Code-Style-Guide) for details about documenting tests.
 
 ## Issues and Pull Requests
+Bugs, feature requests, and other issues should be logged on the [Issues Page](https://github.com/KyleS22/friendly_ground_truth/issues).  When working on an issue, make a new branch from the development branch, make your changes, then make a pull request back to development.  The pull request will trigger Continuous Integration checks before merging back into development.
+
+When a new version is ready for release, make a pull request with the master branch.  Additional checks will be run, and a code review is required.  Once the merge is complete, pushing a new tag in the form "vx.x.x" (see [Semantic Versioning](https://semver.org/) will trigger a release build.
 
 ## Continuous Integration Services
 
