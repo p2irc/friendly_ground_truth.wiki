@@ -60,10 +60,31 @@ icon_data = Image.open(BytesIO(base64.b64decode(icon_name)))  # Convert the base
 icon_image = itk.PhotoImage(icon_data)    # Load the PNG for Tkinter
 ```
 
-
-
+The `overlay_ground_truth.py` script allows you to overlay the output mask of the application with the original image for comparison.
 
 ## Tests
+Tests are located in the `tests` folder in the root directory of the repository.  Testing is run using `pytest`, with the `pytest-mock` and `pytest-cov` modules as specified in the `requirements.txt` file.  
+
+The folders inside the `tests` folder is structured to mirror the `friendly_ground_truth` folder, where ,for example, tests for code in a script in `friendly_ground_truth/controller/` should be found at `tests/controller/`.  
+
+There should be one test file for each class in the project.  For example, a python script `friendly_ground_truth/controller/example.py`:
+
+```python
+class ClassOne():
+    def a_func():
+        ...
+
+class ClassTwo():
+    def another_func():
+        ....
+```
+would have two test files associated with it: `tests/controller/test_class_one.py` and `tests/controller/test_class_two.py`
+
+Within each test file, individual test cases should be defined by one function each, named `test_function_name_case()`.  This allows test cases to remain separate from each other.  Test cases related to similar functionality may be grouped together in test classes, for example having a test class for keyboard interaction test cases, and another class for mouse interaction cases.  
+
+Pytest fixtures should be used to define any commonly used test set-up and mocking behavior.
+
+See the [Code Style Guide](https://github.com/KyleS22/friendly_ground_truth/wiki/Code-Style-Guide) for details about documenting tests.
 
 ## Issues and Pull Requests
 
