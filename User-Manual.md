@@ -27,6 +27,9 @@ When loading an image, pay attention to the file type at the bottom.  You can on
 
 When saving the annotations, you must select a FOLDER to store the annotations in.  The program will automatically name the annotation files and store them in the selected folder.  Two files are produced, a '.png' file for the binary mask, and a '.npy' file containing labels for the annotated landmarks.
 
+## View
+The view menu provides options for configuring the interface.  The preview drop-down allows you to select a setting for the image preview window: docked, floating, or hidden. 
+
 ## Help
 The help menu contains two options.  The first displays an about page that tells you the version number and links to manuals and bug reports.  This window will tell you if there is a new version available for download.
 
@@ -37,6 +40,9 @@ The second option displays keyboard shortcuts for all of the tools.
 ## The Info Panel
 
 The info panel sits at the bottom of the window and displays the current properties of the selected tool.  If no tool is selected, it will display "No Tool Selected".
+
+## The Preview Window
+The preview window shows the entire image with the current annotation mask on top.  This window can be panned and zoomed using the mouse.  Clicking inside any patch will navigate the patch view to that patch for easy editing.
 
 ## The Toolbar
 The toolbar contains all of the tools you need to annotate an image.   At any time, the selected tool can be adjusted using the info panel at the bottom of the screen, by holding down the `CTRL` key and scrolling the mouse wheel, or by `CTRL +` or `CTRL -`.
