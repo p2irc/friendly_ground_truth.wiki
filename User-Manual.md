@@ -18,7 +18,7 @@ First, please install the software if you have not already.  See [Installation](
 ## User Interface
 This section will walk you through every button and menu in the interface, and what it does.
 
-![Initial Interface](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/initial_interface.png)
+![Initial Interface](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/initial_interface.png)
 
 ## File Menu
 The file menu is how you deal with files.  In this case, there are really only two actions you can take: loading an image, or saving the annotations you have worked so hard on.  Both options in the menu will open up a standard file browser.  
@@ -35,7 +35,7 @@ The help menu contains two options.  The first displays an about page that tells
 
 The second option displays keyboard shortcuts for all of the tools.
 
-![Keyboard Shortcuts](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/keyboard_shortcuts.png)
+![Keyboard Shortcuts](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/keyboard_shortcuts.png)
 
 ## The Info Panel
 
@@ -55,13 +55,13 @@ The threshold tool allows you to adjust the overall threshold of the current pat
 Activate the threshold tool by pressing the threshold icon (or 't' on the keyboard).  Holding down `CTRL` and scrolling the mouse-wheel up will decrease the threshold (add more red pixels), and scrolling down will increase the threshold (remove red pixels)
 
 Before Threshold Adjust:
-![Threshold Before](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/initial_thresh.png)
+![Threshold Before](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/initial_thresh.png)
 
 Scrolling Up:
-![Thresh Up](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/thresh_scroll_up.png)
+![Thresh Up](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/thresh_scroll_up.png)
 
 Scrolling Down:
-![Thresh Down](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/thresh_scroll_down.png)
+![Thresh Down](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/thresh_scroll_down.png)
 
 
 ### Add and Remove Region Brushes 
@@ -70,13 +70,13 @@ Scrolling Down:
 The add and remove region brushes are used to add more detail when the threshold tool isn't enough.  The add region brush ('a' on the keyboard) will add a circular region to the foreground (making it red), and the remove region brush ('r' on the keyboard) does the opposite.  Simply click where you want to paint.  Use `CTRL mouse-wheel` to increase or decrease the brush radius as needed.
 
 Before:
-![Before](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/brushes_before.png)
+![Before](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/brushes_before.png)
 
 Adding some regions:
-![Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/brushes_add.png)
+![Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/brushes_add.png)
 
 Removing some regions:
-![Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/brushes_remove.png)
+![Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/brushes_remove.png)
 
 ### Flood Fill Tools 
 ![Flood Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_fixed_black_18dp.png) ![Flood Remove](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/sharp_gps_not_fixed_black_18dp.png)
@@ -86,10 +86,10 @@ Usually, the brush tools are not accurate enough to capture small details.  This
 With the flood add tool selected, select a pixel that you want to be foreground, then hold down `CTRL` and use the mouse-wheel (or the info panel at the bottom, or `CTRL +/-` ) to increase or decrease the tolerance to select more pixels in the area.
 
 Adding with low tolerance:
-![Low Tolerance Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/flood_add_low.png)
+![Low Tolerance Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/flood_add_low.png)
 
 Increasing the tolerance:
-![High tolerance Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/flood_add_high.png)
+![High tolerance Add](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/flood_add_high.png)
 
 ### No Root Tool 
 ![No Root Tool](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_cancel_black_18dp.png)
@@ -97,10 +97,10 @@ Increasing the tolerance:
 The no root tool ('x' on the keyboard) is useful for patches where no foreground pixels are present.  Simply press this button to remove all foreground (red pixels) from the mask. 
 
 Before:
-![Before No Root](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/no_root_before.png)
+![Before No Root](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/no_root_before.png)
 
 After:
-![After No Root](https://github.com/KyleS22/friendly_ground_truth/blob/master/doc/images/no_root_after.png)
+![After No Root](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/no_root_after.png)
 
 ### Previous and Next Patch Buttons 
 ![Prev Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_previous_black_18dp.png) ![Next Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_next_black_18dp.png)
