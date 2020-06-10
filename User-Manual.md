@@ -45,10 +45,10 @@ The info panel sits at the bottom of the window and displays the current propert
 The preview window shows the entire image with the current annotation mask on top.  This window can be panned and zoomed using the mouse.  Clicking inside any patch will navigate the patch view to that patch for easy editing.
 
 Floating Preview:
-![Floating Preview](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/docs/preview_window.png)
+![Floating Preview](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/preview_window.png)
 
 Docked Preview:
-![Docked Preview](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/docked_preview.png)
+![Docked Preview](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/docked_preview_window.png)
 
 ## The Patch View
 The patch view is where you will do most of the annotations.  It is the main view of the interface, and displays the current patch which you can annotate.  Surrounding patches are also displayed, but are greyed out and cannot be edited.
