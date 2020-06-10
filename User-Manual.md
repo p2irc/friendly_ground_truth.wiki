@@ -44,6 +44,9 @@ The info panel sits at the bottom of the window and displays the current propert
 ## The Preview Window
 The preview window shows the entire image with the current annotation mask on top.  This window can be panned and zoomed using the mouse.  Clicking inside any patch will navigate the patch view to that patch for easy editing.
 
+## The Patch View
+The patch view is where you will do most of the annotations.  It is the main view of the interface, and displays the current patch which you can annotate.  Surrounding patches are also displayed, but are greyed out and cannot be edited.
+
 ## The Toolbar
 The toolbar contains all of the tools you need to annotate an image.   At any time, the selected tool can be adjusted using the info panel at the bottom of the screen, by holding down the `CTRL` key and scrolling the mouse wheel, or by `CTRL +` or `CTRL -`.
 
