@@ -44,8 +44,17 @@ The info panel sits at the bottom of the window and displays the current propert
 ## The Preview Window
 The preview window shows the entire image with the current annotation mask on top.  This window can be panned and zoomed using the mouse.  Clicking inside any patch will navigate the patch view to that patch for easy editing.
 
+Floating Preview:
+![Floating Preview](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/docs/preview_window.png)
+
+Docked Preview:
+![Docked Preview](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/docked_preview.png)
+
 ## The Patch View
 The patch view is where you will do most of the annotations.  It is the main view of the interface, and displays the current patch which you can annotate.  Surrounding patches are also displayed, but are greyed out and cannot be edited.
+
+![Patch View](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/patch_view.png)
+
 
 ## The Toolbar
 The toolbar contains all of the tools you need to annotate an image.   At any time, the selected tool can be adjusted using the info panel at the bottom of the screen, by holding down the `CTRL` key and scrolling the mouse wheel, or by `CTRL +` or `CTRL -`.
@@ -97,13 +106,7 @@ Increasing the tolerance:
 ### No Root Tool 
 ![No Root Tool](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_cancel_black_18dp.png)
 
-The no root tool ('x' on the keyboard) is useful for patches where no foreground pixels are present.  Simply press this button to remove all foreground (red pixels) from the mask. 
-
-Before:
-![Before No Root](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/no_root_before.png)
-
-After:
-![After No Root](https://github.com/KyleS22/friendly_ground_truth/blob/master/docs/images/no_root_after.png)
+The no root tool ('x' on the keyboard) is useful for patches where no foreground pixels are present.  Simply press this button to remove all foreground (red pixels) from the mask.  This will automatically move you to the next patch. 
 
 ### Previous and Next Patch Buttons 
 ![Prev Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_previous_black_18dp.png) ![Next Patch](https://github.com/KyleS22/friendly_ground_truth/blob/master/friendly_ground_truth/view/icons/1x/baseline_skip_next_black_18dp.png)
