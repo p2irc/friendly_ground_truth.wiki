@@ -48,6 +48,8 @@ bash install_friendly_gt.sh
 
 At this point, if no prompt appears, the application has been installed.
 
+It can be run by typing `friendly_gt` from any location.
+
 Otherwise:
 ```
 Add ~/bin to your path? (Y/N): yes
