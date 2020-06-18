@@ -11,8 +11,6 @@ Download the binary for your preferred operating system and follow the instructi
 
 [Ubuntu](#Ubuntu)
 
-[MacOs](#MacOs)
-
 ## Windows
 A windows package can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt-windows.zip).
 
@@ -64,15 +62,3 @@ cd friendly_gt_ubuntu
 chmod u+x friendly_gt_ubuntu-latest
 ./friendly_gt_ubuntu-latest
 ```
-## MacOs
-A MacOs binary can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_macos-latest). 
-
-You will need to change the permissions of the binary file to be executable, and then you can run it by double clicking it in the file browser, or by navigating to it in the terminal and typing `./friendly_gt_macos-latest`.
-
-Copy-pasta:
-```
-wget https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_macos-latest
-chmod u+x friendly_gt_macos-latest
-./friendly_gt_macos-latest
-```
-An experimental MacOs application bundle can be downloaded [here](https://github.com/KyleS22/friendly_ground_truth/releases/latest/download/friendly_gt_macos-app.zip).  This bundle has not been fully tested, and may not work at all.  It should be runnable just like any other mac app bundle once you have unzipped it.  If you encounter problems with this bundle, please leave a [Bug Report](https://github.com/KyleS22/friendly_ground_truth/issues).
