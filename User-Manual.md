@@ -27,6 +27,9 @@ When loading an image, pay attention to the file type at the bottom.  You can on
 
 When saving the annotations, you must select a FOLDER to store the annotations in.  The program will automatically name the annotation files and store them in the selected folder.  Two files are produced, a '.png' file for the binary mask, and a '.npy' file containing labels for the annotated landmarks.
 
+### Loading Existing Masks 
+If the image you want to annotate has an existing mask, you can load that mask into the program for further editing.  First, load an image the normal way, then select 'Load Existing Mask' from the file menu, and choose the corresponding mask file.  The name of the mask must match the name of the original image to be loaded, but may contain an additional '_mask' suffix.  For example, the mask file '1-1-111_mask.png' can be loaded for the image file '1-1-111.tif'.  
+
 ## View
 The view menu provides options for configuring the interface.  The preview drop-down allows you to select a setting for the image preview window: docked, floating, or hidden. 
 
